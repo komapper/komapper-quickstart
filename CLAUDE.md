@@ -72,11 +72,11 @@ This is a Komapper quickstart project demonstrating the Komapper ORM framework f
 
 ### Important Technical Details
 
-- **Kotlin Version**: 2.4.0
-- **Komapper Version**: 7.0.0
+- **Kotlin Version**: 2.5.0
+- **Komapper Version**: 8.0.1
 - **Target JVM**: Java 17
-- **KSP**: Version 2.3.9 with KSP2 enabled
-- **Testing**: JUnit 6.1.0 (Jupiter)
+- **KSP**: Version 2.3.16 with KSP2 enabled
+- **Testing**: JUnit 6.1.3 (Jupiter)
 
 ### External Documentation
 For detailed Komapper documentation, refer to: https://www.komapper.org/docs/quickstart/
