@@ -13,10 +13,10 @@ https://www.komapper.org/ja/docs/quickstart/
 ## Requirements
 
 - Java 17 or later
-- Kotlin 2.4.0
-- KSP 2.3.9 with KSP2 enabled
-- Komapper 7.0.0
-- JUnit 6.1.0
+- Kotlin 2.5.0
+- KSP 2.3.16 with KSP2 enabled
+- Komapper 8.0.1
+- JUnit 6.1.3
 
 ## Commands
 

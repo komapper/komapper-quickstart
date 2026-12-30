@@ -19,7 +19,7 @@ java {
 }
 
 dependencies {
-    val komapperVersion = "7.0.0"
+    val komapperVersion = "8.0.1"
     platform("org.komapper:komapper-platform:$komapperVersion").let {
         implementation(it)
         ksp(it)
