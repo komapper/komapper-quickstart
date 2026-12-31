@@ -2,6 +2,8 @@ package org.komapper.quickstart
 
 import org.komapper.core.dsl.Meta
 import org.komapper.core.dsl.QueryDsl
+import org.komapper.core.dsl.operator.count
+import org.komapper.core.dsl.query.first
 import org.komapper.jdbc.JdbcDatabase
 
 fun main() {
@@ -33,5 +35,27 @@ fun main() {
         for ((i, employee) in employees.withIndex()) {
             println("RESULT $i: $employee")
         }
+
+        // (8) select one employee by name
+        val employee = database.runQuery {
+            QueryDsl.from(e).where { e.name eq "AAA" }.first()
+        }
+
+        // (9) update the employee
+        val updated = database.runQuery {
+            QueryDsl.update(e).single(employee.copy(name = "CCC"))
+        }
+        println("UPDATED: $updated")
+
+        // (10) delete the employee
+        database.runQuery {
+            QueryDsl.delete(e).single(updated)
+        }
+
+        // (11) count the remaining employees
+        val count = database.runQuery {
+            QueryDsl.from(e).select(count())
+        }
+        println("COUNT: $count")
     }
 }
